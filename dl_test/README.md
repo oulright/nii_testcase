@@ -42,3 +42,22 @@
 
 ## Зависимости: 
 numpy, torch, timm, opencv-python, decord (если не MacOS), pandas (опционально, для VideoDataset).
+
+---
+
+## Реализация
+
+Решение задания и описание принятых решений — в файле [SOLUTION.md](SOLUTION.md).
+
+```bash
+pip install -r requirements.txt
+
+# обучение
+python3 main.py --path_to_annotation_file /PATH/TO/ANNOTATION.csv \
+    --num_classes 400 --batch_size 8 --num_epochs 10 --lr 1e-3 \
+    --sampling_strategy random --scheduler cosine --val_split 0.1 \
+    --log_dir logs/run --path_to_save runs/model.pth
+
+# тесты (51 passed)
+python3 -m pytest -q
+```
