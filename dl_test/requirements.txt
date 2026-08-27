@@ -1,0 +1,8 @@
+# Зависимости проекта (проверено на: torch 2.13, timm 1.0.28, numpy 2.4, opencv 5.0, decord 0.6)
+numpy
+torch
+timm
+opencv-python
+decord; sys_platform != "darwin"   # на macOS используйте --video_loader opencv
+pandas                             # опционально (VideoDataset читает CSV стандартным csv-модулем)
+tensorboard                        # опционально (--use_tensorboard)

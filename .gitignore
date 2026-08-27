@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Данные, логи и веса (не хранятся в репозитории)
+data/
+logs/
+runs/
+*.pth
+*.log
